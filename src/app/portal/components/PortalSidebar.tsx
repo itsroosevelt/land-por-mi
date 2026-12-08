@@ -301,7 +301,7 @@ export default function PortalSidebar({
         )}
 
         <a
-          href="https://itspormi.com"
+          href="https://www.newtechnologicalrepublic.com"
           target="_blank"
           rel="noopener noreferrer"
           title={isSidebarCollapsed ? 'Sitio web' : undefined}

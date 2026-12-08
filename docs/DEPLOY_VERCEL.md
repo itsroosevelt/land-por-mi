@@ -1,4 +1,4 @@
-# Publicar en Vercel — itspormi.com
+# Publicar en Vercel — newtechnologicalrepublic.com
 
 ## 1. Variables de entorno
 
@@ -18,8 +18,8 @@ Copia cada valor desde tu `.env.local` (ese archivo no se sube a GitHub).
 | `FIREBASE_CLIENT_EMAIL` | |
 | `FIREBASE_PRIVATE_KEY` | Pégala completa, con los `\n`. Vercel acepta el valor tal cual. |
 | `STRIPE_SECRET_KEY` | Clave **live** |
-| `STRIPE_WEBHOOK_SECRET` | La del **webhook nuevo** de itspormi.com (paso 2) |
-| `NEXT_PUBLIC_PORTAL_STRIPE_SUCCESS_URL` | `https://itspormi.com/portal?stripe=success` |
+| `STRIPE_WEBHOOK_SECRET` | La del **webhook nuevo** de newtechnologicalrepublic.com (paso 2) |
+| `NEXT_PUBLIC_PORTAL_STRIPE_SUCCESS_URL` | `https://www.newtechnologicalrepublic.com/portal?stripe=success` |
 | `NEXT_PUBLIC_TREASURY_WALLET` | |
 | `NEXT_PUBLIC_SOLANA_RPC_URL` | |
 | `STAFF_PASSWORD` | Contraseña del panel de staff |
@@ -33,7 +33,7 @@ Las variables `NEXT_PUBLIC_*` se incrustan al compilar: si cambias alguna, vuelv
 
 Stripe Dashboard → **Developers → Webhooks → Add endpoint**:
 
-- URL: `https://itspormi.com/api/payments/stripe/webhook`
+- URL: `https://www.newtechnologicalrepublic.com/api/payments/stripe/webhook`
 - Evento: `checkout.session.completed`
 - Copia el **Signing secret** (`whsec_…`) en `STRIPE_WEBHOOK_SECRET` de Vercel.
 
@@ -41,10 +41,10 @@ El webhook registra el pago aunque el cliente cierre la pestaña antes de volver
 
 ## 3. Dominio
 
-- Vercel → **Settings → Domains** → agrega `itspormi.com` (y `www.itspormi.com` si lo usarás) y
+- Vercel → **Settings → Domains** → agrega `newtechnologicalrepublic.com` (y `www.newtechnologicalrepublic.com` si lo usarás) y
   configura los DNS que indique Vercel.
-- Firebase → Authentication → **Authorized domains**: `itspormi.com` (ya agregado). Si usas
-  `www.itspormi.com`, agrégalo también.
+- Firebase → Authentication → **Authorized domains**: `newtechnologicalrepublic.com` (pendiente de verificar). Si usas
+  `www.newtechnologicalrepublic.com`, agrégalo también.
 
 ## 4. Firebase (ya hecho)
 
