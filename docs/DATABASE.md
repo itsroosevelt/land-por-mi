@@ -1,4 +1,4 @@
-# Base de datos (Firestore) — Por Mí | The New Technological Republic
+# Base de datos (Firestore) — Por Mí | New Technological Republic
 
 Proyecto de Firebase: **`the-new-republic-1`**. Base de datos: `(default)`.
 

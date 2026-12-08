@@ -58,21 +58,21 @@ export default function Home() {
           <FreeTrainingShowcase />
         </div>
 
-        {/* Desde The New Technological Republic TV: fondo y espacios negros */}
+        {/* Desde New Technological Republic TV: fondo y espacios negros */}
         <div className="flex flex-col gap-16 md:gap-20 lg:gap-24 bg-black [&>section]:scroll-mt-28">
           <UdreammsTVShowcase />
 
           {/* Logo de la Gran Colombia centrado */}
           <section className="flex flex-col items-center px-6 text-center">
             <h2 className="mb-8 md:mb-10 text-3xl sm:text-4xl md:text-5xl font-medium leading-[1.05] text-white tracking-tighter">
-              The New Technological Republic
+              New Technological Republic
             </h2>
             {/* América y la Gran Colombia juntas; Ecuador, Colombia, Venezuela y Panamá en media luna alrededor */}
             <div className="relative mb-10 md:mb-14 lg:mb-40">
               <div className="flex flex-col lg:flex-row items-center justify-center gap-12 lg:gap-16 xl:gap-24">
                 <img
                   src="/icons/logo-por-mi-america-840.webp"
-                  alt="The New Technological Republic"
+                  alt="New Technological Republic"
                   loading="lazy"
                   className="w-72 h-72 sm:w-80 sm:h-80 md:w-[28rem] md:h-[28rem] lg:w-[26rem] lg:h-[26rem] xl:w-[30rem] xl:h-[30rem] rounded-full object-cover shadow-[0_0_60px_rgba(255,255,255,0.08)]"
                 />

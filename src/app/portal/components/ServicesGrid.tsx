@@ -20,7 +20,7 @@ export default function ServicesGrid() {
     <div className="space-y-10 w-full min-w-0">
       {/* Page Header */}
       <div className="border-b border-slate-200 pb-6 w-full">
-        <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-slate-900">Tienda The New Technological Republic</h2>
+        <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-slate-900">Tienda New Technological Republic</h2>
         <p className="text-xs md:text-sm text-slate-500 mt-1 font-normal">
           Servicios para crear y hacer crecer tu empresa, a un costo inferior al del mercado.
         </p>

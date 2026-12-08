@@ -1,6 +1,6 @@
 rules_version = '2';
 
-// Reglas de Firestore — Por Mí | The New Technological Republic (proyecto the-new-republic-1).
+// Reglas de Firestore — Por Mí | New Technological Republic (proyecto the-new-republic-1).
 // Esquema de colecciones: docs/DATABASE.md
 //
 // Importante: las rutas /api usan Firebase Admin, que NO pasa por estas reglas.

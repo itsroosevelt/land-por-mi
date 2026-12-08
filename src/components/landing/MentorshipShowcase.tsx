@@ -10,7 +10,7 @@ export default function MentorshipShowcase() {
                         <p className="text-xs font-medium uppercase tracking-[0.25em] text-gray-400 mb-4">03 · Toda América somos Uno</p>
                         <h2 className="font-normal tracking-tight text-black leading-[1.1]">
                             <span className="text-3xl md:text-3xl lg:text-4xl xl:text-5xl block mb-2 font-medium">Bienvenidos a</span>
-                            <span className="text-gray-500 text-xl md:text-2xl lg:text-3xl font-light">The New Technological Republic</span>
+                            <span className="text-gray-500 text-xl md:text-2xl lg:text-3xl font-light">New Technological Republic</span>
                         </h2>
                     </div>
 
@@ -21,7 +21,7 @@ export default function MentorshipShowcase() {
                             nosotros toda América es Uno, y todos son bienvenidos, donde sea que se encuentren.
                             <br />
                             <br />
-                            The New Technological Republic opera como una red descentralizada de servicios, infraestructura y
+                            New Technological Republic opera como una red descentralizada de servicios, infraestructura y
                             educación orientada a la creación masiva de capital y patrimonio:
                         </p>
                         <ul className="mt-6 space-y-4">

@@ -104,7 +104,7 @@ export default function Hero({ onStartQuote }: HeroProps) {
           <div className="w-full md:max-w-[80%] lg:max-w-[70%] text-center space-y-2 sm:space-y-3">
             {/* Título Principal */}
             <h1 className="text-[2.35rem] min-[400px]:text-[2.7rem] sm:text-[3.2rem] md:text-[4.2rem] font-medium leading-[1.02] text-white tracking-tighter">
-              The New <br />
+              New <br />
               Technological Republic
             </h1>
 

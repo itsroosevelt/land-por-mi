@@ -39,7 +39,7 @@ export default function TermsPage() {
                 transition={{ delay: 0.2 }}
                 className="text-xl md:text-2xl text-[#86868b] font-medium max-w-2xl leading-relaxed"
               >
-                Bienvenido a The New Technological Republic, una marca de Luxor Intelligence LLC. Al utilizar nuestros servicios, usted acepta los términos descritos en este documento.
+                Bienvenido a New Technological Republic, una marca de Luxor Intelligence LLC. Al utilizar nuestros servicios, usted acepta los términos descritos en este documento.
               </motion.p>
 
               <motion.div
