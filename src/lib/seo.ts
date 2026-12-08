@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-export const SITE_URL = "https://itspormi.com";
+export const SITE_URL = "https://www.newtechnologicalrepublic.com";
 export const SITE_NAME = "The New Technological Republic";
 
 /** URL estable del logo (Google Search favicon + schema.org). */
