@@ -286,7 +286,7 @@ function PortalLayoutContent({ children }: { children: React.ReactNode }) {
           </button>
           <Link href="/" className="flex items-center gap-2">
             <div className="w-6 h-6 relative shrink-0">
-              <img src="/icons/logo-por-mi-america.webp" alt="The New Technological Republic" className="object-contain w-full h-full" />
+              <img src="/icons/logo-por-mi-america.webp" alt="New Technological Republic" className="object-contain w-full h-full" />
             </div>
             <span className="font-bold text-sm text-slate-900 tracking-tight">Portal</span>
           </Link>

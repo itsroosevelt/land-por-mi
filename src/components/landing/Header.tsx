@@ -112,10 +112,10 @@ export default function Header() {
           <div className="flex items-center gap-4 lg:gap-12 h-full">
             <Link href="/" className="flex items-center gap-2.5 z-50 shrink-0 group">
               <div className="relative w-10 h-10 overflow-hidden rounded-full bg-black shadow-[0_0_20px_rgba(255,255,255,0.08)] transition-transform duration-300 group-hover:scale-110">
-                <img src="/icons/logo-por-mi-america.webp" alt="The New Technological Republic" className="w-full h-full object-cover object-center" />
+                <img src="/icons/logo-por-mi-america.webp" alt="New Technological Republic" className="w-full h-full object-cover object-center" />
               </div>
               <span className="flex flex-col items-center text-center text-sm sm:text-base font-semibold tracking-tighter leading-[1.05] text-white group-hover:text-white transition-colors">
-                <span>The New</span>
+                <span>New</span>
                 <span>Technological Republic</span>
               </span>
             </Link>
@@ -332,7 +332,7 @@ export default function Header() {
                 <div className="flex items-center gap-2.5">
                   <img src="/icons/logo-por-mi-america.webp" alt="" className="w-10 h-10 rounded-full object-cover" />
                   <span className="flex flex-col items-center text-center text-base sm:text-lg font-semibold text-white tracking-tighter leading-[1.05]">
-                    <span>The New</span>
+                    <span>New</span>
                     <span>Technological Republic</span>
                   </span>
                 </div>

@@ -86,7 +86,7 @@ function TiendaContent() {
 
       {/* Encabezado */}
       <section className="bg-black text-white pt-28 pb-6 md:pt-40 md:pb-10 px-6 text-center">
-        <p className="text-xs font-medium uppercase tracking-[0.25em] text-gray-400 mb-4">Tienda · The New Technological Republic</p>
+        <p className="text-xs font-medium uppercase tracking-[0.25em] text-gray-400 mb-4">Tienda · New Technological Republic</p>
         <h1 className="text-4xl md:text-5xl font-medium tracking-tighter leading-[1.05]">
           Servicios para tu{" "}
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-indigo-300 to-blue-600">empresa</span>
@@ -266,7 +266,7 @@ function TiendaContent() {
               {!checkoutLoading && <ArrowRight className="w-4 h-4" />}
             </button>
             <p className="mt-2 text-[11px] text-slate-400 text-center flex items-center justify-center gap-1">
-              <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" /> Tu carrito se guarda: lo pagas de forma segura dentro de la plataforma The New Technological Republic
+              <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" /> Tu carrito se guarda: lo pagas de forma segura dentro de la plataforma New Technological Republic
             </p>
           </div>
         </div>

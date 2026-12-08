@@ -65,7 +65,7 @@ export default function PrivacyPage() {
                   Introducción
                 </h2>
                 <p className="text-[#86868b] font-medium leading-relaxed text-lg">
-                  Luxor Intelligence LLC, empresa propietaria de la marca The New Technological Republic ("nosotros", "nuestro" o "la Empresa"), valoramos su privacidad y estamos comprometidos a proteger su información personal. Esta Política de Privacidad explica detalladamente cómo recopilamos, usamos, compartimos y protegemos la información de los usuarios que utilizan nuestros servicios de consultoría educativa y trámites logísticos.
+                  Luxor Intelligence LLC, empresa propietaria de la marca New Technological Republic ("nosotros", "nuestro" o "la Empresa"), valoramos su privacidad y estamos comprometidos a proteger su información personal. Esta Política de Privacidad explica detalladamente cómo recopilamos, usamos, compartimos y protegemos la información de los usuarios que utilizan nuestros servicios de consultoría educativa y trámites logísticos.
                 </p>
               </div>
 

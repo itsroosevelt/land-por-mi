@@ -66,7 +66,7 @@ const AboutPage = () => {
                   transition={{ delay: 0.2 }}
                   className="text-xl md:text-2xl text-[#86868b] font-medium max-w-3xl leading-relaxed"
                 >
-                  Luxor Intelligence LLC, empresa dueña de The New Technological Republic, es el puente entre el talento internacional y las oportunidades académicas en Estados Unidos, eliminando barreras con honestidad y estrategia.
+                  Luxor Intelligence LLC, empresa dueña de New Technological Republic, es el puente entre el talento internacional y las oportunidades académicas en Estados Unidos, eliminando barreras con honestidad y estrategia.
                 </motion.p>
                 <motion.a
                   initial={{ opacity: 0 }}

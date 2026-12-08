@@ -118,7 +118,7 @@ export default function ChooseYourPath() {
         )}
 
         <p className="mt-12 md:mt-16 text-base text-slate-400 max-w-3xl mx-auto leading-relaxed text-center">
-          Contamos con miles de empresarios e inversionistas en todo tipo de proyectos, y somos la primera comunidad que ayudará a crear los próximos millonarios de <span className="text-white font-medium">The New Technological Republic</span>.
+          Contamos con miles de empresarios e inversionistas en todo tipo de proyectos, y somos la primera comunidad que ayudará a crear los próximos millonarios de <span className="text-white font-medium">New Technological Republic</span>.
         </p>
 
       </div>
